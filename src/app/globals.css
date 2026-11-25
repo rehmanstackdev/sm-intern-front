@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 278 30% 98%;
+  --foreground: 278 20% 12%;
+  --card: 0 0% 100%;
+  --border: 278 24% 91%;
+  --muted: 278 18% 96%;
+  --primary: 278 78% 42%;
+  --accent: 278 55% 94%;
+  --radius: 0.8rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+::selection {
+  background: #d7eee3;
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    100deg,
+    hsl(var(--muted)) 20%,
+    hsl(214 30% 92%) 40%,
+    hsl(var(--muted)) 60%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes skeleton-shimmer {
+  to {
+    background-position-x: -200%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer {
+    animation: none;
+  }
+}
