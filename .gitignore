@@ -9,8 +9,6 @@ out/
 coverage/
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # TypeScript build cache
@@ -26,4 +24,4 @@ pnpm-debug.log*
 # OS and editor files
 .DS_Store
 .idea/
-.vscode/
+config.bat
